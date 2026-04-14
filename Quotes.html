@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elegant Quote List</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+      color: white;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      color: #f8fafc;
+      letter-spacing: 1px;
+    }
+
+    .header p {
+      color: #cbd5e1;
+      font-size: 1rem;
+    }
+
+    .quote-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 22px;
+    }
+
+    .quote-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: 22px;
+      padding: 28px 22px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+      transition: 0.35s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .quote-card::before {
+      content: "❝";
+      position: absolute;
+      top: 10px;
+      left: 18px;
+      font-size: 3rem;
+      color: rgba(255, 255, 255, 0.15);
+    }
+
+    .quote-card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 14px 35px rgba(0, 0, 0, 0.35);
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    .quote-text {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      margin-bottom: 18px;
+      color: #f8fafc;
+      padding-top: 20px;
+    }
+
+    .author {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 30px;
+      background: rgba(255, 255, 255, 0.12);
+      color: #93c5fd;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 35px;
+      color: #cbd5e1;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 600px) {
+      .header h1 {
+        font-size: 2rem;
+      }
+
+      .quote-card {
+        padding: 22px 18px;
+      }
+
+      .quote-text {
+        font-size: 0.98rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Inspirational Quote List</h1>
+      <p>Beautiful thoughts to motivate your day and lift your mindset.</p>
+    </div>
+
+    <div class="quote-grid">
+      <div class="quote-card">
+        <p class="quote-text">Success does not come from what you do occasionally, it comes from what you do consistently.</p>
+        <span class="author">— Marie Forleo</span>
+      </div>
+
+      <div class="quote-card">
+        <p class="quote-text">Believe in yourself, even when nobody else does. Your confidence creates your future.</p>
+        <span class="author">— Unknown</span>
+      </div>
+
+      <div class="quote-card">
+        <p class="quote-text">Dream big, start small, but most importantly, start now.</p>
+        <span class="author">— Simon Sinek</span>
+      </div>
+
+      <div class="quote-card">
+        <p class="quote-text">Hard work beats talent when talent does not work hard.</p>
+        <span class="author">— Tim Notke</span>
+      </div>
+
+      <div class="quote-card">
+        <p class="quote-text">Your future is created by what you do today, not tomorrow.</p>
+        <span class="author">— Robert Kiyosaki</span>
+      </div>
+
+      <div class="quote-card">
+        <p class="quote-text">Do not wait for opportunity. Create it with courage, effort, and patience.</p>
+        <span class="author">— Unknown</span>
+      </div>
+
+      <div class="quote-card">
+        <p class="quote-text">Push yourself because no one else is going to do it for you.</p>
+        <span class="author">— Unknown</span>
+      </div>
+
+      <div class="quote-card">
+        <p class="quote-text">Great things never come from comfort zones.</p>
+        <span class="author">— Roy T. Bennett</span>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>Made with HTML & CSS | Modern Quote Collection</p>
+    </div>
+  </div>
+</body>
+</html>
